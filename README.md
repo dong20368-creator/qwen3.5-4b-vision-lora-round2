@@ -2,6 +2,8 @@
 
 [查看两轮资料与比较报告](https://github.com/dong20368-creator/qwen3.5-4b-vision-lora-round2/releases/tag/round2-7500)
 
+原首轮仓库已删除，快照中的旧 clone 地址不再有效。请从本仓库发行版下载 qwen3.5-4b-vision-lora-main.zip 并解压，使用其中的适配器与说明。
+
 本仓库把首轮 run-003 与第二轮 7500 步训练资料集中为一个项目，并记录一个基座、一个 YOLO 和两个 LoRA 的 Jetson 组合方案。两轮适配器是不同训练阶段的成果，不是完整基座；没有直接把两个 LoRA 权重相加。
 
 资料入口：本仓库 Releases 的 round2-7500 发行版集中保存首轮仓库快照 qwen3.5-4b-vision-lora-main.zip、二轮成果 round2-results-transfer.zip、独立断点 checkpoint-7500-transfer.zip、同基座对照包和报告。首轮快照包含适配器、配置与使用说明；二轮成果包含 adapter、训练清单、脚本、日志与评估。完整基座和引用原图均未上传。
